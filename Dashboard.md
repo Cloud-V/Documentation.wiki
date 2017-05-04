@@ -45,7 +45,7 @@ Allows you to create a new repository.
 
 ## 4 - Top Bar
 Includes the Cloud V logo, the user menu (which gives you access to settings and to logging out) and a search bar to search Cloud V by keyword.
-![User Menu](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/projectcard.png)
+![User Menu](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/usermenu.png)
 
 ## 5 - Footer
 Includes links to contacts and about for Cloud V.
