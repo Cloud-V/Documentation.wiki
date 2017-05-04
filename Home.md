@@ -10,4 +10,3 @@ This is the primary source to get help with Cloud V that anyone can edit.
 # Contributing
 Contributions are very welcome! If you have any tips, tricks or corrections to make, feel free to edit the wiki.
 
-[[About|About Cloud V]]
