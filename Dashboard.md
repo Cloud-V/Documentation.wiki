@@ -1,9 +1,6 @@
-When you log in to Cloud V, you will be greeted with a dashboard.
-
-# Appearance
 ![Dashboard](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/dashboard.png)
 
-The dashboard is where you can access every project you are involved with on the platform: the ones that you created, the ones your collaborators have shared with you and the projects you follow.
+When you log in to Cloud V, the first thing you will see is a dashboard. This is where you can access every project you are involved with on the platform: the ones that you created, the ones your collaborators have shared with you and the projects you follow.
 
 ## 1 - Side Panel
 The side panel shows your profile picture, username and allows you to change which repositories are currently displayed in the project pane. The default, "Repositories", shows repositories owned by you.
