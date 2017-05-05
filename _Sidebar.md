@@ -2,3 +2,4 @@
 * [[Dashboard]]
 * [[Workspace]]
     * [[FSMEdit]]
+    * [[FlexWave]]
