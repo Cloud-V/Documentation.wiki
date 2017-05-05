@@ -49,12 +49,12 @@ Decreases the time resolution enough to fill the whole waveform on one screen.
 ### Beginning Button
 ![Beginning Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/beginning.png)
 
-Moves the blue plumb line back to 0s.
+Moves the waveform pane back to 0s.
 
 ### Directional Buttons
 ![Left Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/left.png)![Right Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/right.png)
 
-Moves the blue plumb line to the next change in the current signal.
+Moves the waveform pane to the previous or next change in the selected signals.
 
 ### Reset
 ![Reset Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/reset.png)
