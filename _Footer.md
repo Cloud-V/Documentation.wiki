@@ -1,2 +1,2 @@
-©Cloud V 2017 ・ All rights reserved. ・ [[About]] ・ [[Licensing]]
+©Cloud V 2017 ・ All rights reserved. ・ [[Licensing]] ・ [About](https://cloudv.io/about.html)
 
