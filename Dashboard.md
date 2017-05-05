@@ -26,7 +26,9 @@ A project card displays a repository's name, description, status, and has button
 If a lock can be seen, this indicates that the repository is private. Only people who you have shared this repository with will be able to access this repository. The repository will also not appear in searches.
 
 #### 2.2 - Browse
-Allows a user to browse a repository, which is going to display its README file and gives you options to interact with the project that are not on the card, including the ability to watch a project, browse the source files out of a workspace, and, if the user has write access, change the name, change whether it is private or public, add contributors, et cetera.
+*Main article: [[Repository Page]]*
+
+Allows a user to browse a repository, which is going to display its description and gives you options to interact with the project that are not on the card, including the ability to watch a project, browse the source files out of a workspace, and, if the user has write access, change the name, change whether it is private or public, add contributors, et cetera.
 
 #### 2.3 - Clone
 Allows the creation of a direct clone of a repository. One can use this to fork your own or someone else's repository, which can be useful if someone would like to work on a project but do not have access to it.
@@ -35,7 +37,7 @@ Allows the creation of a direct clone of a repository. One can use this to fork 
 Downloads a zip file containing the repository's files.
 
 #### 2.5 - Workspace.
-*See main article: [[Workspace]]*
+*Main article: [[Workspace]]*
 
 ### 3 - New Repository Button
 Creates a new repository.
