@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Dashboard]]
+    * [[Repository Page]]
 * [[Workspace]]
     * [[FSMEdit]]
     * [[FlexWave]]
