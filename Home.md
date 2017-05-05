@@ -1,13 +1,13 @@
 [![Cloud V Wiki](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/logo.png)](https://cloudv.io/)
 
-Welcome to the Cloud V wiki (beta).
+Welcome to the Cloud V wiki, the help resource that anyone can edit for the digital design platform that anyone can use.
 
-This is the primary source to get help with Cloud V that anyone can edit.
+![IDE](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/ide.png)
 
 # Content
 * [[Dashboard]]
 * [[Workspace]]
 
 # Contributing
-Contributions are very welcome! If you have any tips, tricks or corrections to make, feel free to edit the wiki.
+Contributions are very welcome! If you have any tips or tricks or would like to better document any features, feel free to edit the wiki.
 
