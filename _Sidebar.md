@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Dashboard]]
     * [[Repository Page]]
+    * [[IP Core System]]
 * [[Workspace]]
     * [[FSMEdit]]
     * [[FlexWave]]
