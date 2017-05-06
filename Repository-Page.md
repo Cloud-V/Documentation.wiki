@@ -18,7 +18,7 @@ Shows the list of contributors to the project.
 *Main article: [[Workspace]]*
 
 ## 6 - IP Core
-*Main article: [[IP Core]]*
+*Main article: [[IP Core|IP Core System]]*
 
 ## 7 - Project Settings
 Allows you to rename a project and/or change its description.
