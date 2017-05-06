@@ -1,4 +1,5 @@
-(This design for the dashboard has not yet been deployed.)
+Warning: This UI is still early in development. Some elements may change.
+***
 
 ![Dashboard](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/dashboard_new.png)
 
@@ -8,7 +9,7 @@ When you log in to Cloud V, the first thing you will see is a dashboard. This is
 This timeline shows a list of activities that have recently happened on Cloud V, including interactions with the user such as repository invites.
 
 ## 2 - Project Panel
-Shows a list of repositories sorted by the level of the user's involvement with them. The C & D buttons stand for "clone" and "duplicate" respectively.
+Shows a list of repositories sorted by the level of the user's involvement with them.
 
 ### Shared Projects
 Shows repositories shared with the user by other users.
