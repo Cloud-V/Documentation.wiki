@@ -27,7 +27,7 @@ Contains outputs from synthesis and simulation.
 Contains the Readme for the repository. As the name may imply, documentation should go in this folder.
 
 ### IP Cores
-Contains [[IP Cores]] that the user has elected to include in their project.
+Contains [[IP Cores|IP Core System]] that the user has elected to include in their project.
 
 ### src
 Contains Verilog source files and SystemVerilog-based testbenches.
