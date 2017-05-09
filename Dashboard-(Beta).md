@@ -1,7 +1,7 @@
 Warning: This UI is still early in development. Some elements may change.
 ***
 
-![Dashboard](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/dashboard_new.png)
+![Dashboard](https://github.com/Cloud-V/Documentation/blob/master/Resources/dashboard_new.png)
 
 When you log in to Cloud V, the first thing you will see is a dashboard. This is where a user can access every project they are involved with on the platform: the ones that they created, the ones their collaborators have shared with and the ones they follow.
 
