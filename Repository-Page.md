@@ -1,4 +1,4 @@
-![Repository Page](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/repositorypage.png)
+![Repository Page](https://github.com/Cloud-V/Documentation/blob/master/Resources/repositorypage.png)
 
 This page has all the information about a certain repository.
 

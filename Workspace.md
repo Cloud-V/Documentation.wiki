@@ -1,4 +1,4 @@
-![Workspace](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/workspace.png)
+![Workspace](https://github.com/Cloud-V/Documentation/blob/master/Resources/workspace.png)
 
 The workspace is the place where you design and develop Verilog modules. The workspace can be reached by pressing the workspace button on any [[project card|Dashboard#project-cards]].
 
@@ -46,7 +46,7 @@ Contains dialog options.
 * Operation has options to manipulate the current file even further: cutting and pasting, renaming, refreshing, and more.
 * Project gives you the option to Validate the project, Simulate/Synthesize the project and Workspace Settings.
 * * Workspace settings allow you to change the ACE Text Editor's theme and font size.
-![Workspace](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/workspacesettings.png)
+![Workspace](https://github.com/Cloud-V/Documentation/blob/master/Resources/workspacesettings.png)
 * Help gives you access to the about page, this wiki (you probably came from there, actually) and lets you report bugs.
 
 There are three shortcut buttons to Validate, Synthesize and Simulate, which you will be doing a lot of. The green icon on the far left shows your connection status to Cloud V.

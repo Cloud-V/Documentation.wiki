@@ -1,4 +1,4 @@
-![FlexWave](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave.png)
+![FlexWave](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave.png)
 
 FlexWave is a robust, fully-featured Javascript-based waveform viewer.
 
@@ -17,47 +17,47 @@ A blue plumb line may be set by clicking anywhere, which shows the values of sig
 Contains buttons and menus to interact with the waveform viewer.
 
 ### + Button
-![Plus Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/plus.png)
+![Plus Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/plus.png)
 
 Shows the module tree:
 
 #### Module Tree
-![Plus Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwavetree.png)
+![Plus Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwavetree.png)
 
 A hierarchical list of signals in the value change dump so they may be added to the list of signals. When a file is loaded, all the signals in the test fixture are added.
 
 ### - Button
-![Minus Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/minus.png)
+![Minus Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/minus.png)
 
 Removes the selected signal in the signal pane from the list of signals.
 
 ### Zoom In Button
-![Zoom In Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/zoomin.png)
+![Zoom In Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/zoomin.png)
 
 Increases time resolution.
 
 ### Zoom Out Button
-![Zoom Out Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/zoomout.png)
+![Zoom Out Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/zoomout.png)
 
 Decreases time resolution.
 
 ### Four-Arrow Button
-![Four-Arrow Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/shuriken.png)
+![Four-Arrow Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/shuriken.png)
 
 Decreases the time resolution enough to fill the whole waveform on one screen.
 
 ### Beginning Button
-![Beginning Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/beginning.png)
+![Beginning Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/beginning.png)
 
 Moves the waveform pane back to 0s.
 
 ### Directional Buttons
-![Left Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/left.png)![Right Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/right.png)
+![Left Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/left.png)![Right Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/right.png)
 
 Moves the waveform pane to the previous or next change in the selected signals.
 
 ### Reset
-![Reset Button](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/flexwave/reset.png)
+![Reset Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/flexwave/reset.png)
 
 Restores waveform viewer to its original settings.
 

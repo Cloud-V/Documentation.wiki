@@ -1,4 +1,4 @@
-![FSMEdit](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/fsmedit.png)
+![FSMEdit](https://github.com/Cloud-V/Documentation/raw/master/Resources/fsmedit.png)
 
 FSMEdit is a finite state machine editor that can compile finite state machines to Verilog.
 
@@ -14,7 +14,7 @@ The designer may seem complicated when you see it for the first time, but it is 
 * Clicking on a transition allows for **text editing** as well, first the condition for said transition (again, copied verbatim to Verilog- usually, name or ~name will suffice) and if it's a Mealy machine, a forward slash (/) and then an assignment statement, which will also be moved verbatim to Verilog.
 
 ## Compile
-![FSMEdit Compiler Fields](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/fsmcompile.png)
+![FSMEdit Compiler Fields](https://github.com/Cloud-V/Documentation/raw/master/Resources/fsmcompile.png)
 
 There are fields you need to fill to assist with the compilation of the finite state machine. There is no magic here: Just fill the fields as you see fit. Inputs and outputs are comma-delimited.
 
