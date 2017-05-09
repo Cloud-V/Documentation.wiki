@@ -1,6 +1,6 @@
 [![Cloud V Wiki](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/logo.png)](https://cloudv.io/)
 
-Welcome to the Cloud V wiki, the help resource that anyone can edit for the digital design platform that anyone can use.
+Welcome to the temporary home of Cloud V wiki, the help resource that anyone can edit for the digital design platform that anyone can use.
 
 ![IDE](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/ide.png)
 
