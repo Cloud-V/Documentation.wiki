@@ -1,4 +1,4 @@
-![Dashboard](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/dashboard.png)
+![Dashboard](https://github.com/Cloud-V/Documentation/blob/master/Resources/dashboard.png)
 
 When you log in to Cloud V, the first thing you will see is a dashboard. This is where a user can access every project they are involved with on the platform: the ones that they created, the ones their collaborators have shared with and the ones they follow.
 
@@ -18,7 +18,7 @@ Shows repositories by other users that the current user has decided to watch.
 Shows a matrix of repository cards that match the level of involvement picked in the side panel.
 
 ### Project Cards
-![Card](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/projectcard.png)
+![Card](https://github.com/Cloud-V/Documentation/blob/master/Resources/projectcard.png)
 
 A project card displays a repository's name, description, status, and has buttons to interact with the repository.
 
@@ -45,7 +45,7 @@ Creates a new repository.
 ## 4 - Top Bar
 Includes the Cloud V logo, the user menu (which gives access to settings and logging out) and a search bar.
 
-![User Menu](https://github.com/Skyus/CloudV-Documentation/blob/master/Resources/usermenu.png)
+![User Menu](https://github.com/Cloud-V/Documentation/blob/master/Resources/usermenu.png)
 
 ## 5 - Footer
 Includes links to contacts and about for Cloud V.
