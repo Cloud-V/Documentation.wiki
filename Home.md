@@ -1,8 +1,8 @@
-[![Cloud V Wiki](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/logo.png)](https://cloudv.io/)
+[![Cloud V Wiki](https://github.com/Cloud-V/Documentation/raw/master/Resources/logo.png)](https://cloudv.io/)
 
 Welcome to the temporary home of the Cloud V wiki, the help resource that anyone can edit for the digital design platform that anyone can use.
 
-![IDE](https://github.com/Skyus/CloudV-Documentation/raw/master/Resources/ide.png)
+![IDE](https://github.com/Cloud-V/Documentation/raw/master/Resources/ide.png)
 
 # Content
 * [[Dashboard]]
