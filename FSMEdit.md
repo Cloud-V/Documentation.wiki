@@ -1,3 +1,7 @@
+`
+Note: This feature is still in beta. The generated Verilog code may not be accurate. Use at your own caution.
+`
+
 ![FSMEdit](https://github.com/Cloud-V/Documentation/raw/master/Resources/fsmedit.png)
 
 FSMEdit is a finite state machine editor that can compile finite state machines to Verilog.
@@ -16,10 +20,10 @@ The designer may seem complicated when you see it for the first time, but it is 
 ## Compile
 ![FSMEdit Compiler Fields](https://github.com/Cloud-V/Documentation/raw/master/Resources/fsmcompile.png)
 
-There are fields you need to fill to assist with the compilation of the finite state machine. There is no magic here: Just fill the fields as you see fit. Inputs and outputs are comma-delimited.
+There are fields that are not needed to assist with the compilation of the finite state machine. Fill the feed as you see fit. Inputs and outputs are comma-delimited.
 
 ## Output
-After you compile, FSMEdit generates read-only Verilog code. You may then copy this code to a Verilog module for use in your project.
+After you compile, FSMEdit generates read-only Verilog code. You may use the button "export to Verilog" to generate a new Verilog module representative of your finite state machine. There may be minor issues with output generations and synchronous resets; fixing those is advised.
 
 ## Help
 Basically a summarized version of the Designer help as written above.
