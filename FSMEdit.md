@@ -1,6 +1,4 @@
-`
-Note: This feature is still in beta. The generated Verilog code may not be accurate. Use at your own caution.
-`
+`Note: This feature is a work-in-progress. The generated Verilog code is not valid. Use at your own discretion.`
 
 ![FSMEdit](https://github.com/Cloud-V/Documentation/raw/master/Resources/fsmedit.png)
 
