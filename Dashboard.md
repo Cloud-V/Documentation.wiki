@@ -36,7 +36,7 @@ Allows the creation of a direct clone of a repository. One can use this to fork 
 #### 2.4 - Download
 Downloads a zip file containing the repository's files.
 
-#### 2.5 - Workspace.
+#### 2.5 - Workspace
 *Main article: [[Workspace]]*
 
 ### 3 - New Repository Button
