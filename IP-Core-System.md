@@ -1,4 +1,4 @@
-Warning: The IP core feature is still early in development. This is a basic guide to the feature.
+Note: This feature is a work-in-progress. Some aspects are still in development.
 ***
 
 IP Cores are a feature of Cloud V: Namely, they are modules that users have elected to export for use by other Cloud V users.
