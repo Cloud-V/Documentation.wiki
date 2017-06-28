@@ -10,6 +10,3 @@ From the [[Repository Page]], you an export a repository's top module as an IP c
 
 ## Importing an IP Core
 In the [[Workspace]], right clicking a folder and picking IP core will allow you to pick from a list of IP cores.
-
-## Future Work
-Ultimately, Cloud V aims to have the IP core feature streamlined for creative professional, meaning users should be able to set prices and licenses for their IP cores. However, as the feature is still early in development, exporting as an IP core is fairly basic.
