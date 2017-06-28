@@ -7,11 +7,12 @@ This list shows the file structure for your project.
 
 You can create five kinds of files in Cloud V by right-clicking a folder:
 * **Plain Text Files**:
-* * **Netlist Report (.rpt.txt)**: A report generated after synthesizing a Verilog module. Read-only.
-* * **Plain (any)**: A user-created text file.
+    * **Netlist Report (.rpt.txt)**: A report generated after synthesizing a Verilog module. Read-only.
+    * **Plain (any)**: A user-created text file.
 * **Verilog Module (.v)**: A (preferably synthesizable) Verilog file. Edited using the ACE text editor.
 * **Verilog Testbench (.v)**: A SystemVerilog text fixture. Edited using the ACE text editor.
 * **Finite State Machine (.fsm)**: A compilable finite state machine. It can be edited using the [[FSMEdit UI|FSMEdit]].
+* **Pin Constraints File (.pcf)**: Pin constraints for a chosen FPGA board. Allows you to generate bitstreams for said FPGA.
 * **Value Change Dump (.vcd)**: Value changes as a result of simulation. Displayed using [[FlexWave]].
 
 Verilog modules can see other Verilog modules in the same folder in addition to regular including.
@@ -41,10 +42,10 @@ The "+" tab allows the user to create new files in a manner similar to right-cli
 ## 3 - Top Bar
 Contains dialog options.
 
-* File allows the user to create new files in a manner similar to right-clicking the directory list, as well as save them. (macOS)? ⌘ + S: Ctrl + S also works for saving.
+* File allows the user to create new files in a manner similar to right-clicking the directory list, as well as save them. Ctrl + S (⌘ + S on macOS) can also save your file.
 * Edit has standard document editing options: Undo, Redo, Cutting, Pasting, Finding/Replacing and more.
-* Project gives you the option to Validate the project, Simulate/Synthesize the project, generate a lattice FPGA bitstream and access the workspace settings.
-* * Workspace settings allow you to change the ACE Text Editor's theme and font size.
+* Project gives you the option to Validate the project, simulate a chosen testbench, synthesize and/or generate a Lattice iCE40-based FPGA bitstream for your project's top module and access the workspace settings.
+    * Workspace settings allow you to change the ACE Text Editor's theme and font size.
 ![Workspace](https://github.com/Cloud-V/Documentation/blob/master/Resources/workspacesettings.png)
 * Help gives you access to the about page, this wiki (you probably came from there, actually) and lets you report bugs.
 
