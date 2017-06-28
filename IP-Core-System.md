@@ -6,7 +6,7 @@ IP Cores are a feature of Cloud V: Namely, they are modules that users have elec
 ## Exporting an IP Core
 ![Publish as IP Core Button](https://github.com/Cloud-V/Documentation/raw/master/Resources/publishasipcore.png)
 
-From the [[Repository Page]], you an export a repository's top module as an IP core by clicking the publish as IP core button. This will allow you to pick a name for your IP core and define inputs and outputs.
+From the [[Repository Page]], a repository's top module may be an exported as an IP core by clicking the "Publish as IP Core button". This will allow the user to pick a name for your IP core and define inputs and outputs.
 
 ## Importing an IP Core
-In the [[Workspace]], right clicking a folder and picking IP core will allow you to pick from a list of IP cores.
+In the [[Workspace]], right clicking a folder and picking IP core will allow a prospective IP Core user to pick a core from the list of IP Cores.
