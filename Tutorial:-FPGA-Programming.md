@@ -76,6 +76,26 @@ To program with iceprog, in the terminal, connect your FPGA board and:
    iceprog -S <TopModule>.bin
 ```
 
-The last is [Malice for iceprog](https://github.com/Skyus/Malice). This is a GUI frontend for iceprog that was developed by one of the Cloud V researchers (read: myself) that makes things a little more friendly and puts up appropriate warnings/configuration instructions for the FPGA boards. Currently, it's available for Linux and is in alpha for macOS. Windows should be coming soon enough.
+The last is [Malice](https://github.com/Skyus/Malice). This is a GUI frontend for iceprog that was developed by one of the Cloud V researchers (read: myself) that makes things a little more friendly and puts up appropriate warnings/configuration instructions for the FPGA boards. Currently, it's available for Linux and is in alpha for macOS. Windows should be coming soon enough.
 
-(In progress.)
+![Malice UI](https://github.com/Cloud-V/Documentation/blob/master/Resources/malice.png)
+
+### 1, 2 - Device Status
+Shows whether the device is detected or not. If it is detected, you may proceed to pick a board. If not, you user may have to re-plug in your FPGA and use ② to refresh the status.
+
+### 3 - Board Picker
+Allows you to pick your board. This does not affect any settings, but rather, limits your options to what is possible with the board and displays info for said board that you may need to know.
+
+### 4 - Bitstream Picker
+This is where you pick the bitstream you downloaded earlier.
+
+### 5 - SPI Flash Program Option
+On some boards, like the Breakout Board you may be able to pick between direct SRAM-based FPGA programming and SPI Flash programming. Some, like the iCEStick Evaluation Kit, only support one option (in this case, SPI Flash only). Generally, it is recommended to use direct SRAM-based FPGA programming whenever possible as a faulty flash program may render a device inoperable.
+
+### 6 - Program Button
+When every other option is set, just press this button and the program will be downloaded onto the FPGA.
+
+### 7 - Notes
+This shows you some notes of intrigue on the board you have picked: warnings, jumper configurations, the like.
+
+Just connect your board, pick it from the drop down menu, pick the bitstream file, press program and you should be good to go.
