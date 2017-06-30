@@ -58,7 +58,7 @@ From the top menu, Project > Generate Bitstream.
 
 From here, you can pick a constraints file (you could have multiple per project for multiple boards or whatever the case may be) and just press generate.
 
-In the "build (read-only)" folder of your repository, a file called <TopModule>.bin should have been generated. Right click it and download it.
+In the "build (read-only)" folder of your repository, a file called `<TopModule>.bin` should have been generated. Right click it and download it.
 
 # Programming
 There are a couple ways you could go about programming the FPGA. Programming is not integrated into Cloud V as that would require a native browser extension of some kind that may introduce security issues, but there are a lot of offline tools.
