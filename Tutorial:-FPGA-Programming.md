@@ -38,7 +38,7 @@ Luckily, icestorm supports initialization in the manner shown above, so there is
 
 Next, you need to create a pin constraints file. You need a pinout of the board for this:
 
-* For the iCEStick, the lovely people over at pighixxx.com have already mapped a pinout [here](http://www.pighixxx.com/test/2016/02/icestick-pinout).
+* For the iCEStick, the lovely people over at pighixxx.com have already mapped a pinout [here](http://www.pighixxx.com/test/2016/02/icestick-pinout). <span style="color: #FF0000;">**DO NOT USE ANY PINS MARKED WITH "FTDI" UNLESS YOU ARE *ABSOLUTELY* SURE OF WHAT YOU ARE DOING OR YOU MAY RENDER THE DEVICE INOPERABLE.**</span>
 * For the Breakout Board, conveniently, the names on the board are the names you want! The LEDs, however, do share pins with the GPIO (from left to right): `B5, B4, A2, A1, C5, C4, B3, C3`. Oh, and the clock is at `J3`.
 
 Creating the file is straightforward. First you pick your board...
@@ -61,4 +61,4 @@ From here, you can pick a constraints file (you could have multiple per project 
 In the "build (read-only)" folder of your repository, a file called <TopModule>.bin should have been generated. Right click it and download it.
 
 # Programming
-(In progress.)
+There are a couple ways you could go about programming 
