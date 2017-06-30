@@ -61,4 +61,21 @@ From here, you can pick a constraints file (you could have multiple per project 
 In the "build (read-only)" folder of your repository, a file called <TopModule>.bin should have been generated. Right click it and download it.
 
 # Programming
-There are a couple ways you could go about programming 
+There are a couple ways you could go about programming the FPGA. Programming is not integrated into Cloud V as that would require a native browser extension of some kind that may introduce security issues, but there are a lot of offline tools.
+
+The first is [Lattice iCECube 2](http://www.latticesemi.com/iCEcube2) but apparently it is not the most well-documented piece of software and it is still a pain to install, which rules it out as the favourable option for Cloud V.
+
+The second is iceprog. A part of icestorm, [iceprog](https://github.com/cliffordwolf/icestorm/tree/master/iceprog) is the metaphorical last piece of the puzzle in the toolchain. You will need iceprog installed locally on your machine, which is a terminal-based tool.
+
+To program with iceprog, in the terminal, connect your FPGA board and:
+
+```bash
+   #For SPI Flash Programming
+   iceprog <TopModule>.bin
+   #For SRAM Programming (Not available on all boards)
+   iceprog -S <TopModule>.bin
+```
+
+The last is [Malice for iceprog](https://github.com/Skyus/Malice). This is a GUI frontend for iceprog that was developed by one of the Cloud V researchers (read: myself) that makes things a little more friendly and puts up appropriate warnings/configuration instructions for the FPGA boards. Currently, it's available for Linux and is in alpha for macOS. Windows should be coming soon enough.
+
+(In progress.)
