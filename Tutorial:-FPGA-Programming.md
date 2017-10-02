@@ -76,7 +76,7 @@ To program with iceprog, in the terminal, connect your FPGA board and:
    iceprog -S <TopModule>.bin
 ```
 
-The last is [Malice](https://github.com/Skyus/Malice). This is a GUI frontend for iceprog that was developed by one of the Cloud V researchers that makes things a little more friendly and puts up appropriate warnings/configuration instructions for the FPGA boards. Currently, it's available for Linux and is in alpha for macOS. Windows should be coming soon enough.
+The last is [Malice](https://github.com/Cloud-V/Malice). This is a GUI frontend for iceprog that was developed by one of the Cloud V researchers that makes things a little more friendly and puts up appropriate warnings/configuration instructions for the FPGA boards. Currently, it's available for Linux and is in alpha for macOS. Windows should be coming soon enough.
 
 ![Malice UI](https://github.com/Cloud-V/Documentation/blob/master/Resources/malice.png)
 
