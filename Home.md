@@ -5,6 +5,7 @@ Welcome to the Cloud V wiki, the help resource that anyone can edit for the digi
 ![IDE](https://github.com/Cloud-V/Documentation/blob/master/Resources/HomeNew.png)
 
 # Content
+* [[Logging In/Signing Up]]
 * [[Dashboard]]
 * [[Workspace]]
 
