@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Logging In/Signing Up]]
 * [[Dashboard]]
     * [[Repository Page]]
     * [[IP Core System]]
