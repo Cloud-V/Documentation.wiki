@@ -1,4 +1,4 @@
-[![Cloud V Wiki](https://github.com/Cloud-V/Documentation/raw/master/Resources/logo.png)](https://cloudv.io/)
+[![Cloud V Wiki](https://github.com/Cloud-V/Documentation/blob/master/Resources/HomeNew.png)](https://cloudv.io/)
 
 Welcome to the Cloud V wiki, the help resource that anyone can edit for the digital design platform that anyone can use.
 
