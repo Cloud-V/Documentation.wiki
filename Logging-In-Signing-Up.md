@@ -9,6 +9,6 @@ There are two ways of signing up and logging in, either through logging in throu
 
 * You can login manually or through GitHub and Google, however logging in through Google is not functioning as of yet. If you do not have a CloudV account you can click on the Sign Up button and it will take you to the window below:
 
-(https://github.com/Cloud-V/Documentation/blob/master/Resources/CreateAccountNew.png)
+![Create New Account](https://github.com/Cloud-V/Documentation/blob/master/Resources/CreateAccountNew.png)
 
-![Create New Account]* You can create an account manually or through GitHub and Google, however signing up through Google is not functioning as of yet.
+* You can create an account manually or through GitHub and Google, however signing up through Google is not functioning as of yet.
